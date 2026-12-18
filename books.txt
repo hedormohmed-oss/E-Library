@@ -1,0 +1,10 @@
+1	Clean Code	Robert C. Martin	Programming	3	3
+2	The Pragmatic Programmer	Andrew Hunt, David Thomas	Programming	3	3
+3	Database System Concepts	Abraham Silberschatz	Database	2	2
+4	Computer Networking: A Top-Down Approach	James Kurose, Keith Ross	Networks	2	2
+5	Artificial Intelligence: A Modern Approach	Stuart Russell, Peter Norvig	AI	2	2
+6	Atomic Habits	James Clear	Personal Development	2	2
+7	The Alchemist	Paulo Coelho	Fiction	2	2
+8	Sapiens	Yuval Noah Harari	History	2	2
+9	The Hobbit	J. R. R. Tolkien	Fantasy	2	2
+10	The Psychology of Money	Morgan Housel	Finance	2	2
